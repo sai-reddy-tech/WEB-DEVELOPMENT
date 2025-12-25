@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Image Gallery</h2>
+
+<div class="gallery">
+  <img src="bird.jpg" alt="A beautiful bird" onclick="openLightbox(this.src)">
+  <img src="dog.jpg" alt="A cute dog" onclick="openLightbox(this.src)">
+  <img src="duck.jpg" alt="A duck in water" onclick="openLightbox(this.src)">
+  <img src="fox.jpg" alt="A fox in the wild" onclick="openLightbox(this.src)">
+  <img src="mountain.jpg" alt="Scenic mountain view" onclick="openLightbox(this.src)">
+  <img src="mouse.jpg" alt="A small mouse" onclick="openLightbox(this.src)">
+  <img src="assassins creed.jpg" alt="Assassin's Creed game" onclick="openLightbox(this.src)">
+  <img src="callofduty.jpg" alt="Call of Duty game" onclick="openLightbox(this.src)">
+  <img src="cyberpunk.jpg" alt="Cyberpunk game" onclick="openLightbox(this.src)">
+  <img src="farcry3.jpg" alt="Far Cry 3 game" onclick="openLightbox(this.src)">
+  <img src="ghostoftsushima.jpg" alt="Ghost of Tsushima game" onclick="openLightbox(this.src)">
+  <img src="halo.jpg" alt="Halo game" onclick="openLightbox(this.src)">
+  <img src="tombraider.jpg" alt="Tomb Raider game" onclick="openLightbox(this.src)">
+  <img src="wherewindmeet.jpg" alt="Where the Wind Meets game" onclick="openLightbox(this.src)">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+  <button class="close-btn" onclick="closeLightbox()">&times;</button>
+  <img id="lightbox-img" alt="Enlarged image">
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>

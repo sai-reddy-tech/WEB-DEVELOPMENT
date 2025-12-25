@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Login/Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="form-wrapper">
+            <div class="form-toggle">
+                <button id="login-btn" class="toggle-btn active">Login</button>
+                <button id="signup-btn" class="toggle-btn">Sign Up</button>
+            </div>
+            <form id="login-form" class="auth-form active">
+                <h2>Welcome Back</h2>
+                <div class="input-group">
+                    <input type="email" id="login-email" placeholder="Email" required>
+                    <span class="error-msg" id="login-email-error"></span>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-password" placeholder="Password" required>
+                    <span class="error-msg" id="login-password-error"></span>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+                <p class="form-link">Forgot password? <a href="#">Reset here</a></p>
+            </form>
+            <form id="signup-form" class="auth-form">
+                <h2>Join Us</h2>
+                <div class="input-group">
+                    <input type="text" id="signup-name" placeholder="Full Name" required>
+                    <span class="error-msg" id="signup-name-error"></span>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="signup-email" placeholder="Email" required>
+                    <span class="error-msg" id="signup-email-error"></span>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="signup-password" placeholder="Password" required>
+                    <span class="error-msg" id="signup-password-error"></span>
+                    <div class="password-strength" id="password-strength"></div>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="signup-confirm-password" placeholder="Confirm Password" required>
+                    <span class="error-msg" id="signup-confirm-error"></span>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+                <p class="form-link">Already have an account? <a href="#" id="switch-to-login">Login</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
